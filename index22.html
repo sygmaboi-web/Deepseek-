@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepfake: Membedah Realitas Sintetis</title>
+    
+    <!-- Link ke Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1 class="neon-title flicker-animation">DEEPFAKE</h1>
+        <p class="neon-subtitle">MEMBEDAH REALITAS SINTETIS</p>
+        <div class="scroll-down">
+            Scroll Down
+            <span>&darr;</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="pengertian" class="content-section">
+                <h2>Dekonstruksi Konsep: Apa Itu Deepfake?</h2>
+                <p>
+                    <strong>Deepfake</strong> adalah teknologi kecerdasan buatan (AI) yang digunakan untuk membuat video atau gambar palsu yang terlihat sangat nyata. Istilah ini adalah gabungan dari <em>"deep learning"</em> (sebuah metode AI yang canggih) dan <em>"fake"</em> (palsu). Sederhananya, ini bukan sekadar editan foto biasa, melainkan sebuah program komputer pintar yang bisa belajar meniru wajah, suara, dan gerakan seseorang dengan sangat akurat.
+                </p>
+                
+                <h3>Bagaimana Cara Kerjanya?</h3>
+                <p>
+                    Bayangkan AI sebagai seorang murid yang sangat rajin. Untuk membuat video deepfake, AI ini "belajar" dari ribuan foto dan video orang yang ingin ditiru. Proses ini menggunakan dua metode utama:
+                </p>
+                <div class="tech-card-container">
+                    <div class="tech-card">
+                        <h4>Generative Adversarial Networks (GANs): Analogi "Seniman vs. Kritikus Seni"</h4>
+                        <p>
+                            Di sini ada dua AI yang saling "bertanding".
+                            <br><br>
+                            <strong>1. AI "Seniman" (Generator):</strong> Tugasnya adalah membuat gambar atau video palsu.
+                            <br><br>
+                            <strong>2. AI "Kritikus" (Discriminator):</strong> Tugasnya adalah menebak mana gambar yang asli dan mana yang palsu.
+                            <br><br>
+                            Setiap kali si Kritikus berhasil menebak, si Seniman akan belajar dari kesalahannya dan mencoba membuat karya yang lebih bagus lagi. Proses ini terus berulang sampai karya si Seniman menjadi sangat realistis dan sulit dibedakan dari aslinya.
+                        </p>
+                    </div>
+                    <div class="tech-card">
+                        <h4>Autoencoders: "Sang Pemahat Wajah Digital"</h4>
+                        <p>
+                           Metode ini sering dipakai untuk menukar wajah (<em>face-swapping</em>). AI akan menganalisis ribuan gambar wajah target dari berbagai sudut dan ekspresi. Setelah "paham" betul dengan struktur wajah target, AI bisa "memahat" ulang wajah tersebut ke video orang lain, lengkap dengan gerakan bibir dan mata yang sinkron.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="dampak" class="content-section">
+                <h2>Dua Sisi Mata Uang: Dampak Deepfake</h2>
+                <div class="impact-grid">
+                    <div class="impact-column impact-positive">
+                        <h3>Sisi Terang: Potensi Positif</h3>
+                        <ul>
+                            <li>
+                                <strong>Industri Film & Hiburan:</strong> Deepfake bisa digunakan untuk membuat efek visual yang luar biasa, seperti "memudakan" aktor atau bahkan "menghidupkan kembali" aktor yang sudah meninggal untuk peran tertentu.
+                                <div class="video-container">
+                                    <iframe width="560" height="315" src="https://www.youtube.com/embed/bC3uH4Xw4Xo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                </div>
+                            </li>
+                            <li>
+                                <strong>Pendidikan:</strong> Bayangkan bisa melihat tokoh sejarah seperti Soekarno "berpidato" di kelasmu. Deepfake bisa membuat pelajaran sejarah menjadi lebih hidup dan menarik.
+                            </li>
+                            <li>
+                                <strong>Seni & Kreativitas:</strong> Memberi seniman alat baru untuk menciptakan karya seni digital yang unik dan belum pernah ada sebelumnya.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="impact-column impact-negative">
+                        <h3>Sisi Gelap: Ancaman di Balik Realitas Palsu</h3>
+                        <ul>
+                            <li>
+                                <strong>Berita Bohong (Hoax) & Propaganda:</strong> Ini adalah bahaya terbesar. Video palsu seorang politisi bisa dibuat untuk menyebar kebohongan, memengaruhi pemilu, dan memicu kekacauan sosial.
+                            </li>
+                            <li>
+                                <strong>Penipuan:</strong> Penjahat bisa meniru suara seorang CEO untuk menelepon manajer keuangan dan meminta transfer uang jutaan rupiah ke rekening mereka.
+                            </li>
+                            <li>
+                                <strong>Perundungan (Bullying) & Pencemaran Nama Baik:</strong> Deepfake sering disalahgunakan untuk membuat konten tidak senonoh dengan wajah orang lain tanpa izin, yang bisa merusak reputasi dan menyebabkan trauma mendalam.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="deteksi" class="content-section">
+                <h2>Menjadi Detektif Digital: Cara Mengenali Deepfake</h2>
+                <p>
+                    Meskipun semakin canggih, video deepfake seringkali masih memiliki kecacatan kecil. Dengan mata yang jeli, kita bisa belajar mengenalinya. Berikut beberapa petunjuknya:
+                </p>
+                <ul class="detection-list">
+                    <li><strong>Gerakan Mata Aneh:</strong> Perhatikan pola kedipan mata. Manusia berkedip secara teratur, tapi AI kadang lupa membuatnya berkedip atau polanya terlihat aneh (terlalu cepat atau lambat).</li>
+                    <li><strong>Ekspresi Wajah Kaku:</strong> Wajah mungkin terlihat kurang emosional atau gerakannya tidak sinkron dengan suara. Bibir yang bergerak tidak pas dengan kata-kata yang diucapkan adalah pertanda besar.</li>
+                    <li><strong>Detail yang Buram atau Aneh:</strong> Fokus pada bagian tepi wajah, seperti di dekat rambut atau telinga. Kadang area ini terlihat buram, goyang, atau warnanya sedikit berbeda dengan bagian wajah lainnya.</li>
+                    <li><strong>Pencahayaan Tidak Konsisten:</strong> Perhatikan bayangan di wajah. Apakah arah datangnya cahaya di wajah sama dengan pencahayaan di seluruh video? Jika tidak, kemungkinan itu rekayasa.</li>
+                    <li><strong>Kulit Terlalu Sempurna:</strong> Waspadai jika kulit wajah terlihat terlalu mulus atau sebaliknya, terlalu aneh dan tidak cocok dengan bagian tubuh lainnya.</li>
+                </ul>
+            </section>
+
+            <section id="hukum" class="content-section">
+                <h2>Jaring Pengaman: Etika dan Hukum di Indonesia</h2>
+                <p>
+                    Di Indonesia, meskipun belum ada hukum khusus bernama "UU Deepfake", pelaku penyalahgunaan tetap bisa dijerat dengan hukum yang sudah ada. Menggunakan deepfake untuk merugikan orang lain adalah tindakan ilegal.
+                </p>
+                <div class="law-table-container">
+                    <table class="law-table">
+                        <thead>
+                            <tr>
+                                <th>Undang-Undang (UU)</th>
+                                <th>Jenis Pelanggaran yang Dicakup</th>
+                                <th>Ancaman Hukuman Maksimal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>UU ITE</strong> (Informasi & Transaksi Elektronik)</td>
+                                <td>Pencemaran nama baik, menyebar berita bohong yang menimbulkan kebencian atau permusuhan.</td>
+                                <td>Penjara 6 tahun dan/atau denda Rp1 Miliar.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>UU PDP</strong> (Pelindungan Data Pribadi)</td>
+                                <td>Menggunakan data pribadi (wajah, suara) orang lain tanpa izin untuk keuntungan pribadi.</td>
+                                <td>Penjara 5 tahun dan/atau denda Rp5 Miliar.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>UU Pornografi</strong></td>
+                                <td>Membuat dan menyebarkan konten pornografi hasil rekayasa.</td>
+                                <td>Penjara 12 tahun dan/atau denda Rp6 Miliar.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>KUHP</strong> (Kitab UU Hukum Pidana)</td>
+                                <td>Penipuan yang menyebabkan kerugian materi.</td>
+                                <td>Penjara 4 tahun.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="kesimpulan" class="content-section">
+                <h2>Masa Depan Realitas: Apa Selanjutnya?</h2>
+                <p>
+                    Deepfake adalah teknologi yang akan terus berkembang. Garis antara dunia nyata dan digital akan semakin tipis. Oleh karena itu, pertahanan terbaik kita bukanlah teknologi canggih, melainkan diri kita sendiri.
+                </p>
+                <p>
+                    Dengan terus belajar, bersikap kritis, dan selalu memverifikasi informasi sebelum percaya atau membagikannya (prinsip <strong>"saring sebelum sharing"</strong>), kita bisa melindungi diri dan orang lain dari dampak negatif teknologi ini.
+                </p>
+                <p class="neon-subtitle" style="font-size: 1.8rem; margin-top: 2rem;">
+                    Di dunia di mana realitas bisa direkayasa, berpikir kritis adalah kekuatan supermu.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Proyek Edukasi Deepfake AI. Dibuat untuk meningkatkan kesadaran dan literasi digital.</p>
+    </footer>
+
+    <!-- Link ke file JavaScript eksternal -->
+    <script src="script.js"></script>
+
+</body>
+</html>
